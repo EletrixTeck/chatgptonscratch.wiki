@@ -23,8 +23,8 @@ Download the source code
 
 
 3.2 : Login to account
- 3.2.1 >>> How to get your [session id](https://github.com/TimMcCool/scratchattach/wiki/Get-your-session-id)
- 3.2.2 Enter your session id here AND your username
+3.2.1 >>> How to get your [session id](https://github.com/TimMcCool/scratchattach/wiki/Get-your-session-id)
+3.2.2 Enter your session id here AND your username
 ![image](https://user-images.githubusercontent.com/71174682/236623045-ddbd2970-f5a0-4120-bc35-3037157e3a9b.png)
 
 4 : Scratch Project
