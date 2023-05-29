@@ -42,4 +42,4 @@ Scratch : [LSD91](https://scratch.mit.edu/users/LSD91/)
 
 I will be happy to help you !
 
-For this see you later!
+Goodbye !
