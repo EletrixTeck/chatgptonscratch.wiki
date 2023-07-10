@@ -1,3 +1,4 @@
+<center>
 Hello !
 
 Welcome to the wiki for creating chatgpt in scratch!
@@ -43,3 +44,4 @@ Scratch : [LSD91](https://scratch.mit.edu/users/LSD91/)
 I will be happy to help you !
 
 Goodbye !
+<center>
