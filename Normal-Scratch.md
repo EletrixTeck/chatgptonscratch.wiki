@@ -8,7 +8,7 @@ First step
 Download the source code 
 [Download](https://github.com/EletrixTeck/chatgptonscratch/archive/refs/heads/main.zip)
 
-2 : Install librairies
+<h1>2 : Install librairies <h1>
 `pip install openai`
 `pip install scratchattach`
 
